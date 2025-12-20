@@ -8,8 +8,8 @@ RANDOM_SEED = 42
 
 def get_train_test_valid(df: pd.DataFrame):
 
-    train, test = train_test_split(df, test_size=0.2, shuffle=True, random_state=RANDOM_SEED)
-    train, valid = train_test_split(train, test_size=0.15, shuffle=True, random_state=RANDOM_SEED)
+    train, test = train_test_split(df, test_size=0.15, shuffle=True, random_state=RANDOM_SEED)
+    train, valid = train_test_split(train, test_size=0.177, shuffle=True, random_state=RANDOM_SEED)
 
     targets = ["price", "price_class"]
 
